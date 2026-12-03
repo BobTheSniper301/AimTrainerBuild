@@ -40,7 +40,7 @@ You can locate shops and buy different attachment to buff you. (As of Alpha 1.0 
 - Endless Mode (V.2)
 
 
-# Alpha 1.0.1
+# Alpha 1.0.2
 ## Patch Notes
 ### Bug Fixes
 - Fixed Flower Blinky

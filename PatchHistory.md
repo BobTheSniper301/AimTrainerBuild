@@ -22,3 +22,15 @@
     - Crit sfx
     - Enemies and sub-enemies have different SFX
 - Added visual in the shop on purchased attachments
+
+# Alpha 1.0.2
+## Patch Notes
+### Bug Fixes
+- Fixed Flower Blinky
+- Fixed many reset bugs
+- Fixed death screen issues
+
+
+
+### Changes
+- Different menu when beating the boss / completing the level
