@@ -26,40 +26,28 @@ You can locate shops and buy different attachment to buff you. (As of Alpha 1.0 
 
 (Rough order of priority)
 ## Roadmap:
+- Events (In progress)
 - Winning + Endless
 - Game Balance (Shop, enemies, time, map generation)
-- Visual transitions
-- Events (In progress)
-- Difficulty
-- Stage Selection (Clicking, Switching, Tracking)
-- Environment Visuals (In progress)
-- Enemy Visuals
 - Increased game feedback to player
 - More info given to player
+- Stage Selection (Clicking, Switching, Tracking)
+- Difficulty
+- Enemy Visuals
+- Environment Visuals (In progress)
+- UI Visuals
+- Visual transitions
 - Endless Mode (V.2)
+
 
 # Alpha 1.0.1
 ## Patch Notes
 ### Bug Fixes
-- Attachments now properly apply their stats
-- Hit sfx no longer plays on shielded enemies
-- Shielded no longer benefit accuracy 
-- Quit button now works
-- Can no longer purchase the same attachment twice in the shop
-- Pressing escape will close inventory
-- Equipped items can now be trashed in inventory
-- Info prompt now displays for the correct amount of time
-- Fix pulse enemy movement
-- Fix certain enemy spawning outside of map
-- Enemy mods will now be added until it has gone through the list instead of stopping after 3
-- Many enemies functionality has been fixed
+- Fixed Flower Blinky
+- Fixed many reset bugs
+- Fixed death screen issues
 
 
 
 ### Changes
-- Slime will always split at least once
-- Sound Changes
-    - Crit sfx
-    - Enemies and sub-enemies have different SFX
-- Added visual in the shop on purchased attachments
-
+- Different menu when beating the boss / completing the level
